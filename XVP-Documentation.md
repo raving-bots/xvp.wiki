@@ -56,15 +56,15 @@
 
 ![7_3.JPG](/.attachments/7_3-5d3147fe-5037-4f09-97ce-39a3b85af01f.JPG)
 
-## Setting brake model
-1. Add brakes the same way as wheels, next to them in hierarchy - add an empty scene component (a brake wrapper) with x and z position at 0, y position should be at the wheel-axle connection (not at the wheel mesh center),  where the axle wrapper is the parent
+## Setting brake pad model
+1. Add brake pads the same way as wheels, next to them in hierarchy - add an empty scene component (a brake pad wrapper) with x and z position at 0, y position should be at the wheel-axle connection (not at the wheel mesh center),  where the axle wrapper is the parent
 
 ![8_2.JPG](/.attachments/8_2-638451ed-13be-4a4d-b7c2-38ae3f121cfe.JPG)
 
-2. Add a brake model as child of the brake wrapper
+2. Add a brake pad model as child of the brake wrapper
 
 ![8_1.JPG](/.attachments/8_1-e942a30b-9fd2-4572-b92a-64d45baea8b3.JPG)
 
-3. Add wheel brake name and position to "Chassis Wheel Hub Names" in "XvpChassisPresentationConfig"
+3. Add brake pad name and position to "Chassis Wheel Hub Names" in "XvpChassisPresentationConfig"
 
 ![8_3.JPG](/.attachments/8_3-3ca3204e-d477-4874-895b-96311666786e.JPG)
