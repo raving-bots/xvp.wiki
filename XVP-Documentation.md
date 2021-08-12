@@ -10,8 +10,8 @@
 
 ## Setting main collision
 1. Add a box collision as a main collider
-2. The main collider should has [0,0,0] position and rotation
-3. The main collider isn't used for collision, so its collision box extent should be [0,0,0]
+2. The main collision should has [0,0,0] position and rotation
+3. The main collision isn't used for collision, so its collision box extent should be [0,0,0]
 
 ![2_1.JPG](/.attachments/2_1-8a68ab16-c227-4413-bffc-cee0f23482d9.JPG)
 
