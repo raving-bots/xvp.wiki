@@ -44,7 +44,7 @@
 ## Setting wheel model
 1. For each axle add an empty component (a wheel wrapper) with x,z position at 0, y should be at the wheel-axle connection (not at the wheel model center),  where the axle wrapper is the parent
 
-![7_2.JPG](/.attachments/7_2-704f7c45-15f5-4df6-b0f8-94b1442d7a7c.JPG)
+![7_2.JPG](/.attachments/7_2-0ac38b8e-a69d-4434-b9ca-edc312c25ad1.JPG)
 
 2. Add the wheel model as child of the wheel wrapper
 
