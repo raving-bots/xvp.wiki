@@ -33,7 +33,7 @@
 ![4_1.JPG](/.attachments/4_1-538bba2b-99db-4e7f-adcb-1332a7dcc21e.JPG)
 
 ## Setting body model
-1. Add an empty scene component as a body wrapper at [0,0,0] position and rotation
+1. Add an empty scene component as a body wrapper at [0,0,0] position 
 2. Add body models as children of the body wrapper
 
 ![5_1.JPG](/.attachments/5_1-cbf612b9-dcb9-43c3-b1be-06f4266fba15.JPG)
@@ -54,7 +54,7 @@
 
 2. Add the wheel model as child of the wheel wrapper
 
-![7_1.JPG](/.attachments/7_1-9f0deb76-51e2-4688-a991-0ad758307ec8.JPG)
+![7_1.JPG](/.attachments/7_1-54257a2c-a836-457a-9241-133ec34a5c54.JPG)
 
 3. Add the wheel wrapper name to "Wheel Scene Name" in appriopriate "XvpWheelPresentationState"
 
@@ -67,7 +67,7 @@
 
 2. Add a brake pad model as child of the brake wrapper
 
-![8_1.JPG](/.attachments/8_1-4e4dcf92-4479-4b38-9c90-4c6dcfa4b313.JPG)
+![8_1.JPG](/.attachments/8_1-3892cf26-2d02-44ea-8f99-52c2375e679a.JPG)
 
 3. Add brake pad name and position to "Chassis Wheel Hub Names" in "XvpChassisPresentationConfig"
 
