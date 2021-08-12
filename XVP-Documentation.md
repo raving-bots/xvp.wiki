@@ -1,7 +1,7 @@
 ## Configuring model
 1. Add a model body wrapper as an empty scene component, it should be at [0,0,0] position
 
-![1_1.JPG](/.attachments/1_1-9322a067-bc90-4a9b-b05e-459d0a670a11.JPG)
+![1_1.JPG](/.attachments/1_1-21ab3368-2c79-4393-b0db-67478a2392f1.JPG)
 
 2. Each wheel model z-position has to be 0
 3. Wheels should be symmetrical on x and y axes for easier configuration
@@ -13,7 +13,7 @@
 2. The body collision wrapper should has [0,0,0] position and rotation
 3. The body collision wrapper isn't used for collision, so its collision box extent should be [0,0,0]
 
-![2_1.JPG](/.attachments/2_1-aab606d5-3499-4a92-bb14-1bb0e938ba6c.JPG)
+![2_1.JPG](/.attachments/2_1-4de3ec9e-6fd9-40ca-9988-3b4f1b4e8081.JPG)
 
 ## Setting secondary collisions
 1. Add body collisions as children of the body collision wrapper
@@ -35,7 +35,7 @@
 ## Setting axle hierarchy
 1. For each (half-) axle add an empty scene component as axle wrapper with y and z position at 0, where body wrapper is the parent
 
-![6_1.JPG](/.attachments/6_1-60634066-95a7-45f9-a2c5-579f3212c97c.JPG)
+![6_1.JPG](/.attachments/6_1-1b57e7a1-1684-45f4-8e27-3a1108eb9f12.JPG)
 
 2. Add an axle wrapper name to "Axle Scene Name" in appriopriate "XvpWheelPresentationState"
 
@@ -65,4 +65,4 @@
 
 3. Add brake pad name and position to "Chassis Wheel Hub Names" in "XvpChassisPresentationConfig"
 
-![8_3.JPG](/.attachments/8_3-d8a72d64-3be0-48a1-afb7-b189d9cf29ca.JPG)
+![8_3.JPG](/.attachments/8_3-3df0d990-2c3f-4aff-bada-ea24a68b25ba.JPG)
