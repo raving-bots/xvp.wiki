@@ -6,7 +6,7 @@
 2. Each wheel model z-position has to be 0
 3. Wheels should be symmetrical on x and y axes for easier configuration
 
-![1_23.jpg](/.attachments/1_23-3cca72a6-5f04-413d-88d2-9b005cd2a012.jpg)
+![1_23.jpg](/.attachments/1_23-99dc2748-6632-41c7-8f81-ab01d685db5d.jpg)
 
 ## Setting main collision
 1. Add a box collision as a main collider
@@ -46,7 +46,7 @@
 ## Setting wheel model
 1. For each axle add an empty component (a wheel wrapper) with x,z position at 0, y should be at the wheel-axle connection (not at the wheel model center),  where the axle wrapper is the parent
 
-![7_2.JPG](/.attachments/7_2-1f8639ab-1663-4a33-9c9c-3c836ae18a78.JPG)
+![7_2.JPG](/.attachments/7_2-20f8a26d-0c14-4996-8480-ca1c58504fe8.JPG)
 
 2. Add the wheel model as child of the wheel wrapper
 
@@ -59,11 +59,11 @@
 ## Setting brake model
 1. Add brakes the same way as wheels, next to them in hierarchy - add an empty scene component (a brake wrapper) with x and z position at 0, y position should be at the wheel-axle connection (not at the wheel mesh center),  where the axle wrapper is the parent
 
-![8_2.JPG](/.attachments/8_2-9642a7e8-92c6-4292-b542-246afbedcc86.JPG)
+![8_2.JPG](/.attachments/8_2-4071bf23-41f5-4e66-97b8-273255c5471b.JPG)
 
 2. Add a brake model as child of the brake wrapper
 
-![8_1.JPG](/.attachments/8_1-1f6747c6-5690-494d-adcb-c704bda3adf7.JPG)
+![8_1.JPG](/.attachments/8_1-e942a30b-9fd2-4572-b92a-64d45baea8b3.JPG)
 
 3. Add wheel brake name and position to "Chassis Wheel Hub Names" in "XvpChassisPresentationConfig"
 
