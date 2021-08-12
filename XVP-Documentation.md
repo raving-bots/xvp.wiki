@@ -59,7 +59,7 @@
 ## Setting brake model
 1. Add brakes the same way as wheels, next to them in hierarchy - add an empty scene component (a brake wrapper) with x and z position at 0, y position should be at the wheel-axle connection (not at the wheel mesh center),  where the axle wrapper is the parent
 
-![8_2.JPG](/.attachments/8_2-4071bf23-41f5-4e66-97b8-273255c5471b.JPG)
+![8_2.JPG](/.attachments/8_2-638451ed-13be-4a4d-b7c2-38ae3f121cfe.JPG)
 
 2. Add a brake model as child of the brake wrapper
 
