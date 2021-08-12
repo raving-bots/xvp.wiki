@@ -30,7 +30,7 @@
 2. The wheel collision has to be at exact position of the wheel model
 3. Radius of the wheel collision should be the half of the wheel width
 
-![5_1.JPG](/.attachments/5_1-cbf612b9-dcb9-43c3-b1be-06f4266fba15.JPG)
+![4_1.JPG](/.attachments/4_1-538bba2b-99db-4e7f-adcb-1332a7dcc21e.JPG)
 
 ## Setting axle hierarchy
 1. For each (half-) axle add an empty scene component as axle wrapper with y and z position at 0, where body wrapper is the parent
