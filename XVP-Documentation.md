@@ -1,4 +1,4 @@
-## Configurating model
+## Configuring model
 1. Add a model body container as an empty scene component, it should be at [0,0,0] position
 
 ![1_1.JPG](/.attachments/1_1-b40751f7-3543-4ce2-8300-c7ab8ee1e749.JPG)
