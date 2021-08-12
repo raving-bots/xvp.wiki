@@ -23,14 +23,14 @@
 
 ## Setting axle hierarchy
 1. For each (half) axle add empty scene component (axle wrapper) with y,z position at 0, where body wrapper is a parent
-2. Add axle wrapper nam to appriopriate XvpWheelPresentationState -> Axle Scene Name
+2. Add axle wrapper name to appriopriate XvpWheelPresentationState -> Axle Scene Name
 
 ## Setting wheel mesh
 1. For each axle add empty component (wheel wrapper) with x,z position at 0, y should be at the wheel-axle connection (not wheel mesh center),  where axle wrapper is a parent, 
 2. Add wheel mesh as child of wheel wrapper
-2. Add wheel wrapper nam to appriopriate XvpWheelPresentationState -> Wheel Scene Name
+2. Add wheel wrapper name to appriopriate XvpWheelPresentationState -> Wheel Scene Name
 
 ## Setting brake mesh
 1. Add brakes the same way as wheels, next to them - add empty component (brake wrapper) with x,z position at 0, y should be at the wheel-axle connection (not wheel mesh center),  where axle wrapper is a parent
 2. Add brakemesh as child of brake wrapper
-3. Add wheel brake names to XvpChassisPresentationConfig -> Chassis Wheel Hub Names
+3. Add wheel brake name to XvpChassisPresentationConfig -> Chassis Wheel Hub Names
