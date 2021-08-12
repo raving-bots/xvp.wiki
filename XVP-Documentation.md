@@ -45,7 +45,7 @@
 
 2. Add an axle wrapper name to "Axle Scene Name" in appriopriate "XvpWheelPresentationState"
 
-![6_2.JPG](/.attachments/6_2-5ab4c66b-4c51-4eee-b1bc-6d3ab3470bb2.JPG)
+![6_2.JPG](/.attachments/6_2-2b86b4e3-f097-490c-867b-31d9f7ee4125.JPG)
 
 ## Setting wheel model
 1. For each axle add an empty component (a wheel wrapper) with x,z position at 0, y should be at the wheel-axle connection (not at the wheel model center),  where the axle wrapper is the parent
