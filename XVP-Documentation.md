@@ -1,5 +1,5 @@
 ## Configuring model
-1. Add a model body container as an empty scene component, it should be at [0,0,0] position
+1. Add a model body wrapper as an empty scene component, it should be at [0,0,0] position
 
 ![1_1.JPG](/.attachments/1_1-9322a067-bc90-4a9b-b05e-459d0a670a11.JPG)
 
@@ -8,20 +8,20 @@
 
 ![1_23.jpg](/.attachments/1_23-7fd256f5-0dda-4a09-83a2-3864f22b1e81.jpg)
 
-## Setting main collision
-1. Add a box collision as a main collider
-2. The main collision should has [0,0,0] position and rotation
-3. The main collision isn't used for collision, so its collision box extent should be [0,0,0]
+## Setting main body collision wrapper
+1. Add a box collision as a body collision wrapper
+2. The body collision wrapper should has [0,0,0] position and rotation
+3. The body collision wrapper isn't used for collision, so its collision box extent should be [0,0,0]
 
 ![2_1.JPG](/.attachments/2_1-aab606d5-3499-4a92-bb14-1bb0e938ba6c.JPG)
 
 ## Setting secondary collisions
-1. Add body collisions as children of the main collider
-2. Set secondary collisions to cover the geometry of the vehicle
+1. Add body collisions as children of the body collision wrapper
+2. Set some secondary collisions to cover the geometry of the vehicle
 
 ![3_1.JPG](/.attachments/3_1-745c5569-dc7f-4006-b246-30311e4a1e3a.JPG)
 
-3. Set some collisions as weights and set them mass
+3. Set some secondary collisions as weights and set them mass
 
 ![3_2.jpg](/.attachments/3_2-75e038fa-8822-4037-bf4b-79e085d4b40e.jpg)
 
@@ -29,12 +29,6 @@
 1. For each wheel add sphere collision as wheel collision
 2. The wheel collision has to be at exact position of the wheel model
 3. Radius of the wheel collision should be the half of the wheel width
-
-![4_1.JPG](/.attachments/4_1-538bba2b-99db-4e7f-adcb-1332a7dcc21e.JPG)
-
-## Setting body model
-1. Add an empty scene component as a body wrapper at [0,0,0] position 
-2. Add body models as children of the body wrapper
 
 ![5_1.JPG](/.attachments/5_1-cbf612b9-dcb9-43c3-b1be-06f4266fba15.JPG)
 
