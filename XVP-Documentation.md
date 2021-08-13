@@ -1,8 +1,10 @@
+[[_TOC_]]
+
 # Introduction
 
+Basic information about the XVP package.
 
-
-# Vehicle physics
+# Getting started
 
 - [Configuring a new vehicle model](/XVP-Documentation/Configuring-a-new-vehicle-model)
 
@@ -14,10 +16,17 @@
 
 # References
 
+## Programming
+
+- [What is Entity-Component-System? (the example of a bunny)](https://www.guru99.com/entity-component-system.html)
+
+## Vehicle physics
+
 - [Webinar: The new vehicle physics engine by Raving Bots](https://youtu.be/afi8yK-S0HQ)
 - [Climbing 100% grade (testing the tyre friction coefficient)](https://youtu.be/WC1veLr1Od4)
 - [Tire friction and rolling resistance coefficients (for different tyre types)](http://hpwizard.com/tire-friction-coefficient.html)
 - [Friction and Friction Coefficients (a useful material-to-material friction table)](https://www.engineeringtoolbox.com/friction-coefficients-d_778.html)
+- [The Racing & High-Performance Tire: Chapter 6: Tire Behavior](http://insideracingtechnology.com/tirebkexerpt2.htm)
 - [The Absolute Guide to Racing Tires - Part 1 - Lateral Force](http://racingcardynamics.com/racing-tires-lateral-force/)
 - [Extremum-Seeking Control of ABS Braking in Road Vehicles With Lateral Force Improvement (useful plots)](https://www.semanticscholar.org/paper/Extremum-Seeking-Control-of-ABS-Braking-in-Road-Din%C3%A7men-G%C3%BCven%C3%A7/a3f7998a3c1267a4715e64eb738840471d4386c2)
 - [Combined Slip Tire Models (useful plots)](https://skill-lync.com/student-projects/Combined-Slip-Brush-Tire-Model-15854)
