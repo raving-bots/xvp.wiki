@@ -75,7 +75,7 @@ The example UI code also uses the `IXvpPawnUI` interface and the `FXvpPawnUpdate
 
 If you don't have any special requirements for the pawn class, you can simply use the `AXvpPawn` actor as a base, which implements both of the above interfaces for you. The included example pawn blueprints inherit from this class. You can also create a subclass and reparent your blueprints to it, if you wish to override the I/O methods (e.g. to inject your own inputs) but leave the UI code as-is.
 
-See [[Configuring a new vehicle model]] for the blueprint documentation.
+See [Configuring a new vehicle model](/XVP-Documentation/Configuring-a-new-vehicle-model) for the blueprint documentation.
 
 ## XvpInputActionSet
 
