@@ -1,7 +1,7 @@
 [[_TOC_]]
 
 #Plugin content
-1. Ta make the plugin enabled, go to "Settings" -> "Plugins" -> "Project" -> "Physics" amd toggle on "Enabled"
+1. Ta make the plugin enabled, go to "Settings" -> "Plugins" -> "Project" -> "Physics" and toggle on "Enabled"
 
 ![10.JPG](/.attachments/10-0f876a4e-8b50-41f4-80c7-67fe3decd2cc.JPG)
 
