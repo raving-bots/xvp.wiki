@@ -1,6 +1,10 @@
 [[_TOC_]]
 
 #Plugin content
+1. Add the plugin to project's Plugin folder and add the plugin folder there. If there is no folder "Plugins", create a new one. 
+
+![12.jpg](/.attachments/12-f6e3a80e-307f-48ad-948f-738e64360702.jpg)
+
 1. Ta make the plugin enabled, go to "Settings" -> "Plugins" -> "Project" -> "Physics" and toggle on "Enabled"
 
 ![10.JPG](/.attachments/10-0f876a4e-8b50-41f4-80c7-67fe3decd2cc.JPG)
