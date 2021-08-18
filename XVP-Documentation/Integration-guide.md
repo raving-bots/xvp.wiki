@@ -24,7 +24,7 @@ To test the plugin with the example content:
 * Set the pawn class in your GameMode to `BP_XvpPawn_ExampleRed` or `BP_XvpPawn_ExampleBlue`
 * Start the game
 
-![A.JPG](/.attachments/A-119fef2d-dc9a-4fb5-b9df-5256587acb27.JPG)
+![A.JPG](/.attachments/A-f03b11d6-79f2-4dda-ab0a-793e1aab2be3.JPG)
 
 Alternatively you can add the the `BP_XvpWorld_Example` blueprint to your own map.
 
