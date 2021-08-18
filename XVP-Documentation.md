@@ -6,13 +6,14 @@ Basic information about the XVP package.
 
 # Getting started
 
-- [Configuring a new vehicle model](/XVP-Documentation/Configuring-a-new-vehicle-model)
+1. [Plugin integration guide](/XVP-Documentation/Plugin-integration-guide)
+2. [Configuring a new vehicle model](/XVP-Documentation/Configuring-a-new-vehicle-model)
 
 # Third party assets
 
-- [Urban City (UE Marketplace)](https://www.unrealengine.com/marketplace/en-US/product/urban-city)
-- [Meadow - Environment Set (UE Marketplace)](https://www.unrealengine.com/marketplace/en-US/product/meadow-environment-set)
-- [Realistic Car HD 01 (Unity Asset Store)](https://assetstore.unity.com/packages/3d/vehicles/land/realistic-car-hd-01-135301)
+1. [Urban City (UE Marketplace)](https://www.unrealengine.com/marketplace/en-US/product/urban-city)
+2. [Meadow - Environment Set (UE Marketplace)](https://www.unrealengine.com/marketplace/en-US/product/meadow-environment-set)
+3. [Realistic Car HD 01 (Unity Asset Store)](https://assetstore.unity.com/packages/3d/vehicles/land/realistic-car-hd-01-135301)
 
 # References
 
