@@ -24,7 +24,7 @@ To test the plugin with the example content:
 * Set the pawn class in your GameMode to `BP_XvpPawn_ExampleRed` or `BP_XvpPawn_ExampleBlue`
 * Start the game
 
-**TODO: screen**
+![A.JPG](/.attachments/A-119fef2d-dc9a-4fb5-b9df-5256587acb27.JPG)
 
 Alternatively you can add the the `BP_XvpWorld_Example` blueprint to your own map.
 
@@ -65,7 +65,7 @@ The class constructor already adds necessary components to the actor. In the blu
 
 Additionally on the XvpWorld itself there's a `MaxParallelism` property that determines how many worker threads are used for the ECS simulation. Two special values are 0 (uses the number of cores - 1) and 1 (which runs all jobs on the game thread and doesn't use the Taskflow library at all).
 
-**TODO: screen**
+![B.JPG](/.attachments/B-6abe9400-2915-4401-a516-555a7d893f5f.JPG)
 
 ## IXvpPawnUI, IXvpPawnIO and XvpPawn
 
@@ -98,7 +98,7 @@ The plugin includes a few classes that implement a simple HUD, a runtime paramet
 
 Using these classes and blueprint is entirely optional. You can safely ignore this if you want to use your own UI. Reading the source should give you an idea on how to extract HUD information from the simulation.
 
-**TODO: screens**
+![C.JPG](/.attachments/C-497e7e84-8d92-437e-984b-b6ccfb82f49f.JPG)
 
 Most of the UI is implemented in native code with UMG blueprints providing layout and bindings:
 
