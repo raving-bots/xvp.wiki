@@ -12,6 +12,7 @@ The descriptions are supplemented progressively.
 
 1. [Plugin integration guide](/XVP-Documentation/Plugin-integration-guide)
 2. [Configuring a new vehicle model](/XVP-Documentation/Configuring-a-new-vehicle-model)
+3. [Conversion of physical units](/XVP-Documentation/Conversion-of-physical-units)
 
 # Third party assets
 
