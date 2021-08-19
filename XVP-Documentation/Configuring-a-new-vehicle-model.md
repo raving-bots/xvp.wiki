@@ -1,6 +1,6 @@
 [[_TOC_]]
 
-# Creating a new vehicle
+# Creating a new vehicle blueprint
 
 As the initial step, please duplicate one of the existing car blueprints in the XVPDemo project or the XVP plugin content. That will allow you to start with a complete set of required components and links between them. In the next steps, you can focus on replacing the 3D model and aligning collision components to the vehicle body.
 
