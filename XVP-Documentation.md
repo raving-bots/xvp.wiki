@@ -2,7 +2,11 @@
 
 # Introduction
 
-Basic information about the XVP package.
+The wiki documentation contains basic information covering XVP plugin installation and configuring a new vehicle model.
+
+Component and parameter descriptions are in the comments in the source code. In addition, the Unreal Engine editor generates tooltips based on the comments.
+
+The descriptions are supplemented progressively.
 
 # Getting started
 
