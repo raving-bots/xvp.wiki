@@ -2,9 +2,9 @@
 
 # Introduction
 
-The wiki documentation contains basic information covering XVP plugin installation and configuring a new vehicle model.
+The wiki documentation contains basic information covering the XVP plugin installation and configuring a new vehicle model.
 
-Component and parameter descriptions are in the comments in the source code. In addition, the Unreal Engine editor generates tooltips based on the comments.
+Component and parameter descriptions are in comments in the source code. In addition, the Unreal Engine editor generates tooltips based on the comments.
 
 The descriptions are supplemented progressively.
 
@@ -14,6 +14,8 @@ The descriptions are supplemented progressively.
 2. [Configuring a new vehicle model](/XVP-Documentation/Configuring-a-new-vehicle-model)
 
 # Third party assets
+
+The XVP plugin does not come with 3rd party assets. However, external assets were used for creating the XVPDemo project. You can use all contents of the XVPDemo project if you already purchased the following assets:
 
 1. [Urban City (UE Marketplace)](https://www.unrealengine.com/marketplace/en-US/product/urban-city)
 2. [Meadow - Environment Set (UE Marketplace)](https://www.unrealengine.com/marketplace/en-US/product/meadow-environment-set)
