@@ -50,7 +50,7 @@
 
 2. Add the wheel model as child of the wheel wrapper
 
-![7_1.JPG](/.attachments/7_1-54257a2c-a836-457a-9241-133ec34a5c54.JPG)
+![7_1 new.JPG](/.attachments/7_1%20new-ff7f1b49-19ab-468a-b7a3-83f9f5cfd03c.JPG)
 
 3. Add the wheel wrapper name to "Wheel Scene Name" in appriopriate "XvpWheelPresentationState"
 
