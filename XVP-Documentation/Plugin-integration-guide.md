@@ -5,7 +5,7 @@
 As the initial step, please clone the git repository to download the **XVPDemo project** containing the **XVP plugin** using the following link:
 - https://dev.azure.com/raving-bots/xvp/_git/xvp
 
-To install the XVP plugin, copy the plugin folder from the XVPDemo project (containing the `XVP.uplugin` file) to your project's `Plugins` folder and then restart the editor.
+To install the **XVP plugin**, copy the plugin folder from the **XVPDemo project** (containing the `XVP.uplugin` file) to your project's `Plugins` folder and then restart the editor.
 
 To update the plugin you must close the editor and first **remove** the entire `XVP` folder from `Plugins`, and then copy the new one. Otherwise the project might fail to compile or work properly.
 
