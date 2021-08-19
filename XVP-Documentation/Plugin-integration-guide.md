@@ -98,7 +98,7 @@ The plugin includes a few classes that implement a simple HUD, a runtime paramet
 
 Using these classes and blueprint is entirely optional. You can safely ignore this if you want to use your own UI. Reading the source should give you an idea on how to extract HUD information from the simulation.
 
-![C.JPG](/.attachments/C-8783feaf-5946-447b-881b-6d1e453146c4.JPG)
+![C.jpg](/.attachments/C-7a997804-2067-4844-9508-66f9e1930257.jpg)
 
 Most of the UI is implemented in native code with UMG blueprints providing layout and bindings:
 
