@@ -21,11 +21,11 @@ To make the plugin content visible, press "View Options" in Content Browser, the
 
 To test the plugin with the example content:
 
-* Copy the contents of `Plugins/XVP/Config/ExampleInput.ini` to your project's `Config/DefaultInput.ini` (if you already have mappings, you can append the lines at the end of the each section instead of overwriting the entire file)
-* Open the `LV_XvpDemo` map
-* Set the HUD class in your GameMode to `BP_XvpHUD_Example`
-* Set the pawn class in your GameMode to `BP_XvpPawn_ExampleRed` or `BP_XvpPawn_ExampleBlue`
-* Start the game
+1. Copy the contents of `Plugins/XVP/Config/ExampleInput.ini` to your project's `Config/DefaultInput.ini` (if you already have mappings, you can append the lines at the end of the each section instead of overwriting the entire file)
+1. Open the `LV_XvpDemo` map
+1. Set the HUD class in your GameMode to `BP_XvpHUD_Example`
+1. Set the pawn class in your GameMode to `BP_XvpPawn_ExampleRed` or `BP_XvpPawn_ExampleBlue`
+1. Start the game
 
 ![A.JPG](/.attachments/A-f03b11d6-79f2-4dda-ab0a-793e1aab2be3.JPG)
 
