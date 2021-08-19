@@ -6,7 +6,7 @@ The wiki documentation contains basic information covering the XVP plugin instal
 
 Component and parameter descriptions are in comments in the source code. In addition, the Unreal Engine editor generates tooltips based on the comments.
 
-The descriptions are supplemented progressively.
+The descriptions are supplemented gradually.
 
 # Getting started
 
