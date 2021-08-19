@@ -2,10 +2,10 @@
 
 # Installing the plugin
 
-As the initial step, please clone the git repository to download the **XVPDemo project** together with the **XVP plugin** using the following link:
+As the initial step, please clone the git repository to download the **XVPDemo project** containing the **XVP plugin** using the following link:
 - https://dev.azure.com/raving-bots/xvp/_git/xvp
 
-To install XVP, copy the plugin folder (containing the `XVP.uplugin` file) to your project's `Plugins` folder and then restart the editor.
+To install the XVP plugin, copy the plugin folder from the XVPDemo project (containing the `XVP.uplugin` file) to your project's `Plugins` folder and then restart the editor.
 
 To update the plugin you must close the editor and first **remove** the entire `XVP` folder from `Plugins`, and then copy the new one. Otherwise the project might fail to compile or work properly.
 
@@ -15,7 +15,7 @@ You can enable or disable the plugin through the Plugins window ("Settings" -> "
 
 ![10.JPG](/.attachments/10-0f876a4e-8b50-41f4-80c7-67fe3decd2cc.JPG)
 
-To make the plugin content visible press "View Options" in Content Browser, then toggle on "Show Plugin Content":
+To make the plugin content visible, press "View Options" in Content Browser, then toggle on "Show Plugin Content":
 
 ![1.jpg](/.attachments/1-65536868-ab2b-4d80-9279-176b0e77bace.jpg)
 
