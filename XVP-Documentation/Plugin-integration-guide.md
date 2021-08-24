@@ -1,11 +1,37 @@
 [[_TOC_]]
 
-# Installing the plugin
+# Downloading the plugin
+
+## Source version
 
 As the initial step, please clone the git repository to download the **XVPDemo project** containing the **XVP plugin** using the following link:
+
 - https://dev.azure.com/raving-bots/xvp/_git/xvp
 
 To install the **XVP plugin**, copy the plugin folder from the **XVPDemo project** (containing the `XVP.uplugin` file) to your project's `Plugins` folder and then restart the editor.
+
+Visual Studio 2019 must be installed or the editor will fail to launch with a "modules missing" error message.
+
+## Precompiled version
+
+We can also provide you with a link to download a precompiled version of the plugin. This way you can launch the editor with the plugin even without Visual Studio 2019.
+
+Using the Git version is recommended over using the precompiled binaries as they have a lot limitations:
+
+* Only launching the editor will work without the compiler installed. Packaging the project will still require it.
+* They support only the Development and Shipping configurations (trying to use DebugGame will likely require the compiler anyway).
+* They can only be used with the exact Unreal Engine version they were compiled for. This is indicated by the distribution name, for example `XVP_Plugin_b2021.08.75_UE4.26.2` is a build for Unreal Engine 4.26.2 and cannot be used with any other version. The engine version we use depends on our internal needs and might change without warning.
+* They only support 64-bit environments.
+* They're only provided on demand, whereas Git version is always up to date.
+
+# Installing the plugin
+
+To install the **XVP plugin**, copy the plugin folder to your project's `Plugins` folder and then restart the editor. The plugin folder can be found:
+
+* In the source version: inside XVPDemo project (`XVPDemo/Plugins/XVP`)
+* In the precompiled version: inside the distribution folder (`XVP_Plugin_<version>/XVP`)
+
+The correct folder has an `XVP.uplugin` file inside.
 
 To update the plugin you must close the editor and first **remove** the entire `XVP` folder from `Plugins`, and then copy the new one. Otherwise the project might fail to compile or work properly.
 
