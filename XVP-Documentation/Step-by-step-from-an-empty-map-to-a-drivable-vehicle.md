@@ -8,6 +8,8 @@
 
 # Setting a surface type on the ground
 
+# Placing an autopilot spline
+
 # Creating a new vehicle blueprint
 
 # Editing a new vehicle blueprint
