@@ -11,7 +11,7 @@ The descriptions are supplemented gradually.
 # Getting started
 
 1. [Plugin integration guide](/XVP-Documentation/Plugin-integration-guide)
-1. [From an empty map to a drivable vehicle](/XVP-Documentation/From-an-empty-map-to-a-drivable-vehicle)
+1. [From an empty map to a drivable vehicle](/XVP-Documentation/Step-by-step-from-an-empty-map-to-a-drivable-vehicle)
 1. [Configuring a new vehicle model](/XVP-Documentation/Configuring-a-new-vehicle-model)
 1. [Conversion of physical units](/XVP-Documentation/Conversion-of-physical-units)
 
