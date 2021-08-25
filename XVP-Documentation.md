@@ -11,16 +11,17 @@ The descriptions are supplemented gradually.
 # Getting started
 
 1. [Plugin integration guide](/XVP-Documentation/Plugin-integration-guide)
-2. [Configuring a new vehicle model](/XVP-Documentation/Configuring-a-new-vehicle-model)
-3. [Conversion of physical units](/XVP-Documentation/Conversion-of-physical-units)
+1. [From an empty map to a drivable vehicle](/XVP-Documentation/From-an-empty-map-to-a-drivable-vehicle)
+1. [Configuring a new vehicle model](/XVP-Documentation/Configuring-a-new-vehicle-model)
+1. [Conversion of physical units](/XVP-Documentation/Conversion-of-physical-units)
 
 # Third party assets
 
 The XVP plugin does not come with 3rd party assets. However, external assets were used for creating the XVPDemo project. You can use all contents of the XVPDemo project if you already purchased the following assets:
 
 1. [Urban City (UE Marketplace)](https://www.unrealengine.com/marketplace/en-US/product/urban-city)
-2. [Meadow - Environment Set (UE Marketplace)](https://www.unrealengine.com/marketplace/en-US/product/meadow-environment-set)
-3. [Realistic Car HD 01 (Unity Asset Store)](https://assetstore.unity.com/packages/3d/vehicles/land/realistic-car-hd-01-135301)
+1. [Meadow - Environment Set (UE Marketplace)](https://www.unrealengine.com/marketplace/en-US/product/meadow-environment-set)
+1. [Realistic Car HD 01 (Unity Asset Store)](https://assetstore.unity.com/packages/3d/vehicles/land/realistic-car-hd-01-135301)
 
 # References
 
