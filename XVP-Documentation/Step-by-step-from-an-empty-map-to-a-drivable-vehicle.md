@@ -2,7 +2,7 @@
 
 1. Choose "Content" folder in Contetn Browser
 2. Press right mouse button on an empty content browser area
-3. Choose Bleuprint Class
+3. Choose Blueprint Class
 
 ![SCREEN 1.jpg](/.attachments/SCREEN%201-04a0e19b-b707-42b0-9899-67248ec414e7.jpg)
 
