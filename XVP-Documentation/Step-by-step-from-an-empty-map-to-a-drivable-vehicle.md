@@ -121,50 +121,50 @@ https://docs.unrealengine.com/4.27/en-US/BuildingWorlds/BlueprintSplines/Referen
 
 # Creating a new vehicle blueprint
 
-22. Drag pawn example from "XVP Content" -> "XVP" -> "Blueprints" to "Content"
-23. Choose "Copy Here" option
+1. Drag pawn example from "XVP Content" -> "XVP" -> "Blueprints" to "Content"
+2. Choose "Copy Here" option
 
 ![SCREEN 22.jpg](/.attachments/SCREEN%2022-60a087f3-e4db-4a97-adcf-534e63923ded.jpg)
 
 # Editing a new vehicle blueprint
 
-24. Open just copied pawn blueprint
-25. Remove placeholder wheel meshes and replace them with your own
-26. Set appriopriate static mesh
-27. Set appriopriate materials
-28. Set location, rotation and scale
+1. Open just copied pawn blueprint
+2. Remove placeholder wheel meshes and replace them with your own
+3. Set appriopriate static mesh
+4. Set appriopriate materials
+5. Set location, rotation and scale
 
 ![SCREEN 23.JPG](/.attachments/SCREEN%2023-10396a71-138a-4d11-a0b1-16160c290abe.JPG)
 
-29. Remove placeholder steering wheel meshes and replace them with your own
-30. Set appriopriate static mesh and materials
-31. Set location, rotation and scale
+6. Remove placeholder steering wheel meshes and replace them with your own
+7. Set appriopriate static mesh and materials
+8. Set location, rotation and scale
 
 ![SCREEN 25.JPG](/.attachments/SCREEN%2025-9bc9544d-ee3b-429f-89fc-de9a47aad6b6.JPG)
 
-32. Remove placeholder body meshes and replace them with your own
-33. Set appriopriate static mesh and materials, set location, rotation and scale
+9. Remove placeholder body meshes and replace them with your own
+10. Set appriopriate static mesh and materials, set location, rotation and scale
 
 ![SCREEN 26.JPG](/.attachments/SCREEN%2026-abcea7ea-2591-48b9-be59-ee68fe6ca40c.JPG)
 
-34. Change collisions
+11. Change collisions
 
 ![SCREEN 27.JPG](/.attachments/SCREEN%2027-c03167cc-0b95-4835-ab10-11aeb8cd38b8.JPG)
 
-35. Change weights
+12. Change weights
 
 ![SCREEN 28.JPG](/.attachments/SCREEN%2028-4922c9b0-daa1-4250-b282-e9f5e6a801f0.JPG)
 
-31. Set wheel coliders to appiopriate locations
+13. Set wheel coliders to appiopriate locations
 
 ![SCREEN 29.JPG](/.attachments/SCREEN%2029-104aa34e-88c2-4698-b983-5488a798ccdb.JPG)
 
-32. Set on all added meshes, "Collsions Presets" to "NoCollision"
+14. Set on all added meshes, "Collsions Presets" to "NoCollision"
 
 ![SCREEN 30.JPG](/.attachments/SCREEN%2030-680e597a-6c9d-4fd1-9b9d-62edd9aa6ddf.JPG)
 
-33. To change default vehicle to newly created vehicle, open created GameMode
-34. Change Default Pawn Class to newly created vehicle
+15. To change default vehicle to newly created vehicle, open created GameMode
+16. Change Default Pawn Class to newly created vehicle
 
 ![SCREEN 31.JPG](/.attachments/SCREEN%2031-fac7fc03-061a-44b5-8cd7-c8de92d9dd3b.JPG)
 
