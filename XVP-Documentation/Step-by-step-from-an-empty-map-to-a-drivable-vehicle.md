@@ -17,7 +17,7 @@
 ![SCREEN 3.JPG](/.attachments/SCREEN%203-17e3cfc6-5cd3-4e44-950f-c303b9b863ba.JPG)
 
 6. Press right mouse button on an empty area in the Content Browser again
-7. Choose "Bleuprint Class"
+7. Choose "Blueprint Class"
 
 ![SCREEN 4.jpg](/.attachments/SCREEN%204-7aa8f35d-dddd-4c49-9428-f331c81c413d.jpg)
 
