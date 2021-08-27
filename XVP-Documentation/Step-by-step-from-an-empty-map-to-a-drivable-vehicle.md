@@ -90,8 +90,8 @@
 
 8. Click right mouse button on Spline 
 9. Choose "Spline Generation Panel" to easily add new spline points. More information about Spline utility:
- https://docs.unrealengine.com/4.26/en-US/BuildingWorlds/BlueprintSplines/HowTo/EditSplineComponentInEditor/
-https://docs.unrealengine.com/4.27/en-US/BuildingWorlds/BlueprintSplines/Reference/SplineEditorTool/
+[Spline Editor Tool](https://docs.unrealengine.com/4.27/en-US/BuildingWorlds/BlueprintSplines/Reference/SplineEditorTool/)
+[How To Edit Spline Component In Editor](https://docs.unrealengine.com/4.26/en-US/BuildingWorlds/BlueprintSplines/HowTo/EditSplineComponentInEditor/)
 
 ![SCREEN 17.jpg](/.attachments/SCREEN%2017-1f7024f0-8d8b-4557-856a-a94d5ad51447.jpg)
 
@@ -127,6 +127,8 @@ https://docs.unrealengine.com/4.27/en-US/BuildingWorlds/BlueprintSplines/Referen
 ![SCREEN 22.jpg](/.attachments/SCREEN%2022-82cb3088-6eee-42b8-aa2c-17e4601678a4.jpg)
 
 # Editing a new vehicle blueprint
+
+[More information about configuring model](/XVP-Documentation/Configuring-a-new-vehicle-model)
 
 1. Open just copied pawn blueprint
 2. Remove placeholder wheel meshes and replace them with your own
