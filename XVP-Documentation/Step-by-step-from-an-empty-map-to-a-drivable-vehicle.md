@@ -22,7 +22,7 @@
 ![SCREEN 4.jpg](/.attachments/SCREEN%204-7aa8f35d-dddd-4c49-9428-f331c81c413d.jpg)
 
 8. Choose Player Controller
-9. Game Mode Base will be created
+9. Player Controller will be created
 
 ![SCREEN 5.JPG](/.attachments/SCREEN%205-af8fe91b-4643-4104-b744-c9d4fe25ff2f.JPG)
 
