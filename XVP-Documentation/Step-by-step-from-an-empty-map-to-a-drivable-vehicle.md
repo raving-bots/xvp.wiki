@@ -26,16 +26,24 @@
 
 ![SCREEN 5.JPG](/.attachments/SCREEN%205-af8fe91b-4643-4104-b744-c9d4fe25ff2f.JPG)
 
-10. Open "Settings" -> "Project Settings"
+10. Open just created Player Controller
+
+![SCREEN 32.JPG](/.attachments/SCREEN%2032-65622f9a-f1ea-4a8f-a6ff-dc998b2bde44.JPG)
+
+11. Toggle on "Show Mouse Cursor" and "Enable Click Events"
+
+![SCREEN 33.JPG](/.attachments/SCREEN%2033-3166277e-2194-436e-a96b-1b59f20e1323.JPG)
+
+12. Open "Settings" -> "Project Settings"
 
 ![SCREEN 6.jpg](/.attachments/SCREEN%206-14864b38-7299-405a-aabb-398cdc263800.jpg)
 
-11. Choose "Maps & Modes" tab
-12. Set "Default GameMode" to just created GameMode
-13. Set "Default Pawn Class" to "BP_XvpPawn_ExampleBlue", it will be default vehicle in game
-14. Set "HUD Class" to "BP_XvpHUD_Example", it will be HUD used in game
-15. Set "PlayerController Class" to just created PlayerController
-16. Remember to save every time you modify any file
+13. Choose "Maps & Modes" tab
+14. Set "Default GameMode" to just created GameMode
+15. Set "Default Pawn Class" to "BP_XvpPawn_ExampleBlue", it will be default vehicle in game
+16. Set "HUD Class" to "BP_XvpHUD_Example", it will be HUD used in game
+17. Set "PlayerController Class" to just created PlayerController
+18. Remember to save every time you modify any file
 
 ![SCREEN 7.JPG](/.attachments/SCREEN%207-f4bf3e48-f94c-4e8f-8f15-c58bcfff97bb.JPG)
 
