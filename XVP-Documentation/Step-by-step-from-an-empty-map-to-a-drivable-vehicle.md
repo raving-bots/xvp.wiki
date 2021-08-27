@@ -39,10 +39,10 @@
 ![SCREEN 6.jpg](/.attachments/SCREEN%206-14864b38-7299-405a-aabb-398cdc263800.jpg)
 
 13. Choose "Maps & Modes" tab
-14. Set "Default GameMode" to just created GameMode
+14. Set "Default GameMode" to just created Game Mode
 15. Set "Default Pawn Class" to "BP_XvpPawn_ExampleBlue", it will be default vehicle in game
 16. Set "HUD Class" to "BP_XvpHUD_Example", it will be HUD used in game
-17. Set "PlayerController Class" to just created PlayerController
+17. Set "PlayerController Class" to just created Player Controller
 18. Remember to save every time you modify any file
 
 ![SCREEN 7.JPG](/.attachments/SCREEN%207-f4bf3e48-f94c-4e8f-8f15-c58bcfff97bb.JPG)
@@ -61,7 +61,7 @@
 
 ![SCREEN 9.JPG](/.attachments/SCREEN%209-7e1ed04e-fe88-4913-adce-55cd3b554d41.JPG)
 
-7. List of actions and axis should be filled in
+7. If successful, list of actions and axes should be filled in
 
 ![SCREEN 10.JPG](/.attachments/SCREEN%2010-1cf99529-8c7a-45d9-834f-cde3d627b7a2.JPG)
 
@@ -72,8 +72,8 @@
 # Setting a surface type on the ground
 
 1. Select the ground on the level
-2. In Details Windows, find Collision tab, then "Phys Material Override"
-3. Press list, and select pre-made surface (eg. PS_Asphalt)
+2. In Details Window, find "Phys Material Override"
+3. Press list, and then select pre-made surface (eg. PS_Asphalt)
 
 ![SCREEN 12.jpg](/.attachments/SCREEN%2012-26f48e87-c2b9-4946-a090-c59fe0cd05bf.jpg)
 
@@ -88,10 +88,10 @@
 
 ![SCREEN 14.JPG](/.attachments/SCREEN%2014-6cfe90b4-0567-4691-82b3-1b3e40e12192.JPG)
 
-4. Move Spline bluepirnt on scene
+4. Drag Spline bluepirnt on scene
 5. Then choose Spline on scene
 
-![SCREEN 15.JPG](/.attachments/SCREEN%2015-5d42f058-263f-4239-98b6-e7662c5e19ce.JPG)
+![SCREEN 15.JPG](/.attachments/SCREEN%2015-8cd9e0f9-f82a-49b2-ab19-1d7f64a4b7e1.JPG)
 
 6. Press "Add Component" button
 7. Find and choose "Spline" component
@@ -117,9 +117,9 @@
 
 ![SCREEN 19.jpg](/.attachments/SCREEN%2019-a0b1d9d0-7044-4cf1-8aed-1cca696ff606.jpg)
 
-16. Set "Cylinder" from list next to the "Spline Static Mesh"
-17. Set any desired material from list next to the "Spline Mesh Material"
-18. When you end modyfing Spline on scene, click "Edit Blueprint" button
+16. Set "Spline Static Mesh" to "Cylinder" from list
+17. Set "Spline Mesh Material" to any desired material from list
+18. When you finished modyfing Spline on scene, click "Edit Blueprint" button
 19. Then press "Apply Instance Changes to Blueprint"
 
 ![SCREEN 20.jpg](/.attachments/SCREEN%2020-55c447b9-3950-434f-a417-4ccde8d937a6.jpg)
@@ -138,45 +138,42 @@
 
 # Editing a new vehicle blueprint
 
-[More information about configuring model](/XVP-Documentation/Configuring-a-new-vehicle-model)
+The best thing in the beginning is to read [more information about configuring a vehicle](/XVP-Documentation/Configuring-a-new-vehicle-model)
 
 1. Open just copied pawn blueprint
 2. Remove placeholder wheel meshes and replace them with your own
-3. Set appriopriate static mesh
-4. Set appriopriate materials
-5. Set location, rotation and scale
+3. Set appriopriate static mesh, materials and transform 
 
 ![SCREEN 23.JPG](/.attachments/SCREEN%2023-e1aeca30-c430-4dbe-b697-5bd472eeec62.JPG)
 
-6. Remove placeholder steering wheel meshes and replace them with your own
-7. Set appriopriate static mesh and materials
-8. Set location, rotation and scale
+4. Remove placeholder steering wheel meshes and replace them with your own
+5. Set appriopriate static mesh, materials and transform
 
 ![SCREEN 25.JPG](/.attachments/SCREEN%2025-16ce7de2-6e29-4693-9693-ec73140abc1f.JPG)
 
-9. Remove placeholder body meshes and replace them with your own
-10. Set appriopriate static mesh and materials, set location, rotation and scale
+6. Remove placeholder body meshes and replace them with your own
+7. Set appriopriate static mesh, materials and transform
 
 ![SCREEN 26.JPG](/.attachments/SCREEN%2026-308a175b-483f-469b-ba6d-3c9ab0b26999.JPG)
 
-11. Change collisions
+8. Change collisions
 
 ![SCREEN 27.JPG](/.attachments/SCREEN%2027-866d3049-d763-466f-be5e-c2cf408991c0.JPG)
 
-12. Change weights
+9. Change weights
 
 ![SCREEN 28.JPG](/.attachments/SCREEN%2028-f787252a-3a5a-4dad-8a61-d28b0623aeeb.JPG)
 
-13. Set wheel coliders to appiopriate locations
+10. Set wheel coliders to appiopriate locations
 
 ![SCREEN 29.JPG](/.attachments/SCREEN%2029-23a0238a-bc16-40bd-9b30-83de7cacc32d.JPG)
 
-14. Set on all added meshes, "Collsions Presets" to "NoCollision"
+11. Set on all added meshes, "Collsions Presets" to "NoCollision"
 
 ![SCREEN 30.JPG](/.attachments/SCREEN%2030-d2d5fccc-3ee9-4637-85b1-e3fb08f08101.JPG)
 
-15. To change default vehicle to newly created vehicle, open created GameMode
-16. Change Default Pawn Class to newly created vehicle
+12. To change default vehicle to newly created vehicle, open created GameMode
+13. Change Default Pawn Class to newly created vehicle
 
 ![SCREEN 31.JPG](/.attachments/SCREEN%2031-771fee71-f83b-4b1a-b331-66f7a30010bc.JPG)
 
