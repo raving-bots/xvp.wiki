@@ -16,26 +16,26 @@
 
 ![SCREEN 3.JPG](/.attachments/SCREEN%203-17e3cfc6-5cd3-4e44-950f-c303b9b863ba.JPG)
 
-2. Press right mouse button on an empty content browser area again
-3. Choose Bleuprint Class
+6. Press right mouse button on an empty content browser area again
+7. Choose Bleuprint Class
 
 ![SCREEN 4.jpg](/.attachments/SCREEN%204-7aa8f35d-dddd-4c49-9428-f331c81c413d.jpg)
 
-4. Choose Player Controller
-5. Game Mode Base will be created
+8. Choose Player Controller
+9. Game Mode Base will be created
 
 ![SCREEN 5.JPG](/.attachments/SCREEN%205-af8fe91b-4643-4104-b744-c9d4fe25ff2f.JPG)
 
-6. Open "Settings" -> "Project Settings"
+10. Open "Settings" -> "Project Settings"
 
 ![SCREEN 6.jpg](/.attachments/SCREEN%206-14864b38-7299-405a-aabb-398cdc263800.jpg)
 
-7. Choose "Maps & Modes" tab
-8. Set Default GameMode to just created GameMode
-8. Set Default Pawn Class to "BP_XvpPawn_ExampleBlue", it will be default vehicle in game
-9. Set HUD class to "BP_XvpHUD_Example", it will be HUD used in game
-10. Set PlayerController Class to just created PlayerController
-11. Remember to save every time you modify any file
+11. Choose "Maps & Modes" tab
+12. Set Default GameMode to just created GameMode
+13. Set Default Pawn Class to "BP_XvpPawn_ExampleBlue", it will be default vehicle in game
+14. Set HUD class to "BP_XvpHUD_Example", it will be HUD used in game
+15. Set PlayerController Class to just created PlayerController
+16. Remember to save every time you modify any file
 
 ![SCREEN 7.JPG](/.attachments/SCREEN%207-f4bf3e48-f94c-4e8f-8f15-c58bcfff97bb.JPG)
 
