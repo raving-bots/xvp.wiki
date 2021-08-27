@@ -3,12 +3,12 @@
 # Configuring the main blueprint classes
 
 1. Choose "Content" folder in Contetn Browser
-2. Press right mouse button on an empty content browser area
-3. Choose Blueprint Class
+2. Press right mouse button on an empty area in the content browser 
+3. Choose "Blueprint Class"
 
 ![SCREEN 1.jpg](/.attachments/SCREEN%201-ea316ffc-511a-49a2-b631-d4f00e6d7a6a.jpg)
 
-4. Choose Game Mode Base 
+4. Choose "Game Mode Base"
 
 ![SCREEN 2.JPG](/.attachments/SCREEN%202-6e2f5aa7-731c-4ba2-9198-cd05772237cf.JPG)
 
@@ -16,12 +16,12 @@
 
 ![SCREEN 3.JPG](/.attachments/SCREEN%203-17e3cfc6-5cd3-4e44-950f-c303b9b863ba.JPG)
 
-6. Press right mouse button on an empty content browser area again
-7. Choose Bleuprint Class
+6. Press right mouse button on an empty area in the content browser again
+7. Choose "Bleuprint Class"
 
 ![SCREEN 4.jpg](/.attachments/SCREEN%204-7aa8f35d-dddd-4c49-9428-f331c81c413d.jpg)
 
-8. Choose Player Controller
+8. Choose "Player Controller"
 9. Player Controller will be created
 
 ![SCREEN 5.JPG](/.attachments/SCREEN%205-af8fe91b-4643-4104-b744-c9d4fe25ff2f.JPG)
@@ -31,10 +31,10 @@
 ![SCREEN 6.jpg](/.attachments/SCREEN%206-14864b38-7299-405a-aabb-398cdc263800.jpg)
 
 11. Choose "Maps & Modes" tab
-12. Set Default GameMode to just created GameMode
-13. Set Default Pawn Class to "BP_XvpPawn_ExampleBlue", it will be default vehicle in game
-14. Set HUD class to "BP_XvpHUD_Example", it will be HUD used in game
-15. Set PlayerController Class to just created PlayerController
+12. Set "Default GameMode" to just created GameMode
+13. Set "Default Pawn Class" to "BP_XvpPawn_ExampleBlue", it will be default vehicle in game
+14. Set "HUD Class" to "BP_XvpHUD_Example", it will be HUD used in game
+15. Set "PlayerController Class" to just created PlayerController
 16. Remember to save every time you modify any file
 
 ![SCREEN 7.JPG](/.attachments/SCREEN%207-f4bf3e48-f94c-4e8f-8f15-c58bcfff97bb.JPG)
@@ -43,7 +43,7 @@
 
 1. Open "Settings" -> "Project Settings" again
 2. Choose "Input" tab
-3. For quick start: Click "Import" button
+3. Press "Import" button
 
 ![SCREEN 8.JPG](/.attachments/SCREEN%208-d9c84fc6-9747-4b72-8819-a2bb000666d1.JPG)
 
