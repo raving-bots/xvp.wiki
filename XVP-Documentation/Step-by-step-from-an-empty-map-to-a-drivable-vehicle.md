@@ -172,8 +172,8 @@ The best thing in the beginning is to read [more information about configuring a
 
 ![SCREEN 30.JPG](/.attachments/SCREEN%2030-d2d5fccc-3ee9-4637-85b1-e3fb08f08101.JPG)
 
-12. To change default vehicle to newly created vehicle, open created GameMode
-13. Change Default Pawn Class to newly created vehicle
+12. To change default vehicle to created vehicle, open created Game Mode
+13. Change Default Pawn Class to desired vehicle
 
 ![SCREEN 31.JPG](/.attachments/SCREEN%2031-771fee71-f83b-4b1a-b331-66f7a30010bc.JPG)
 
