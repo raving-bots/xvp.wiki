@@ -4,29 +4,29 @@
 2. Press right mouse button on an empty content browser area
 3. Choose Blueprint Class
 
-![SCREEN 1.jpg](/.attachments/SCREEN%201-04a0e19b-b707-42b0-9899-67248ec414e7.jpg)
+![SCREEN 1.jpg](/.attachments/SCREEN%201-ea316ffc-511a-49a2-b631-d4f00e6d7a6a.jpg)
 
 4. Choose Game Mode Base 
 
-![SCREEN 2.JPG](/.attachments/SCREEN%202-db4bc56b-1263-406b-b753-ec58f6fbcdd3.JPG)
+![SCREEN 2.JPG](/.attachments/SCREEN%202-6e2f5aa7-731c-4ba2-9198-cd05772237cf.JPG)
 
 5. Game Mode Base will be created
 
-![SCREEN 3.JPG](/.attachments/SCREEN%203-9414e333-61b0-4498-814e-edcb2041a563.JPG)
+![SCREEN 3.JPG](/.attachments/SCREEN%203-17e3cfc6-5cd3-4e44-950f-c303b9b863ba.JPG)
 
 2. Press right mouse button on an empty content browser area again
 3. Choose Bleuprint Class
 
-![SCREEN 4.jpg](/.attachments/SCREEN%204-66a22dfc-60bf-4c8f-94e5-ac5738ccebea.jpg)
+![SCREEN 4.jpg](/.attachments/SCREEN%204-7aa8f35d-dddd-4c49-9428-f331c81c413d.jpg)
 
 4. Choose Player Controller
 5. Game Mode Base will be created
 
-![SCREEN 5.JPG](/.attachments/SCREEN%205-7952c607-48b9-4b3f-9514-2905b784dd58.JPG)
+![SCREEN 5.JPG](/.attachments/SCREEN%205-af8fe91b-4643-4104-b744-c9d4fe25ff2f.JPG)
 
 6. Open "Settings" -> "Project Settings"
 
-![SCREEN 6.jpg](/.attachments/SCREEN%206-719c4dbe-31bf-46c6-8e66-7122d3517be4.jpg)
+![SCREEN 6.jpg](/.attachments/SCREEN%206-14864b38-7299-405a-aabb-398cdc263800.jpg)
 
 7. Choose "Maps & Modes" tab
 8. Set Default GameMode to just created GameMode
@@ -35,7 +35,7 @@
 10. Set PlayerController Class to just created PlayerController
 11. Remember to save every time you modify any file
 
-![SCREEN 7.JPG](/.attachments/SCREEN%207-4424889a-2f72-4763-80a1-9bf5fd539b18.JPG)
+![SCREEN 7.JPG](/.attachments/SCREEN%207-f4bf3e48-f94c-4e8f-8f15-c58bcfff97bb.JPG)
 
 # Configuring the default input
 
@@ -43,21 +43,21 @@
 2. Choose "Input" tab
 3. For quick start: Click "Import" button
 
-![SCREEN 8.JPG](/.attachments/SCREEN%208-b5c626cd-8c7b-4b47-91f2-92588b97ad49.JPG)
+![SCREEN 8.JPG](/.attachments/SCREEN%208-d9c84fc6-9747-4b72-8819-a2bb000666d1.JPG)
 
 4. Go to "Plugins" -> "XVP" -> "Config" folder
 5. Select "ExampleInput.ini"
 6. Press "Open" button
 
-![SCREEN 9.JPG](/.attachments/SCREEN%209-f04951ef-5f25-45b8-aace-c5a16b69633b.JPG)
+![SCREEN 9.JPG](/.attachments/SCREEN%209-7e1ed04e-fe88-4913-adce-55cd3b554d41.JPG)
 
 7. List of actions and axis should be filled in
 
-![SCREEN 10.JPG](/.attachments/SCREEN%2010-4758a125-aead-4a6c-8868-cb24cf301b93.JPG)
+![SCREEN 10.JPG](/.attachments/SCREEN%2010-1cf99529-8c7a-45d9-834f-cde3d627b7a2.JPG)
 
 8. Alternativly, you can add or modify every input independed, jest select "plus" icon next to actions or axis kust to create new binding, and then select "plus" icon next to add new key binding. Remember, all bindings names are coded, so don't change them
 
-![SCREEN 11.JPG](/.attachments/SCREEN%2011-a6b40bea-ff23-4e8b-997d-d9bf01492199.JPG)
+![SCREEN 11.JPG](/.attachments/SCREEN%2011-8fc3280b-d3d3-4009-b6dc-9ad666b8fe1a.JPG)
 
 # Setting a surface type on the ground
 
@@ -65,39 +65,39 @@
 2. In Details Windows, find Collision tab, then "Phys Material Override"
 3. Press list, and select pre-made surface (eg. PS_Asphalt)
 
-![SCREEN 12.jpg](/.attachments/SCREEN%2012-adec3d6e-bbd4-4d66-9fe0-c90b2550fa2d.jpg)
+![SCREEN 12.jpg](/.attachments/SCREEN%2012-26f48e87-c2b9-4946-a090-c59fe0cd05bf.jpg)
 
 # Placing an autopilot spline
 
 1. Choose "Content" folder in Contetn Browser
 2. Press right mouse button on an empty content browser area
 
-![SCREEN 13.jpg](/.attachments/SCREEN%2013-4b2408eb-b376-43a6-8c43-4d958601df62.jpg)
+![SCREEN 13.jpg](/.attachments/SCREEN%2013-78f9b0cc-ec7b-4143-aa57-5b5098f80997.jpg)
 
 3. Find and choose XvpSpline class
 
-![SCREEN 14.JPG](/.attachments/SCREEN%2014-3f290d78-3432-41b1-b682-be5c6b82c110.JPG)
+![SCREEN 14.JPG](/.attachments/SCREEN%2014-6cfe90b4-0567-4691-82b3-1b3e40e12192.JPG)
 
 4. Move Spline bluepirnt on scene
 5. Then choose Spline on scene
 
-![SCREEN 15.JPG](/.attachments/SCREEN%2015-0494a81d-155b-4051-8ad8-c31799912517.JPG)
+![SCREEN 15.JPG](/.attachments/SCREEN%2015-5d42f058-263f-4239-98b6-e7662c5e19ce.JPG)
 
 6. Press "Add Component" button
 7. Find and choose "Spline" component
 
-![SCREEN 16.jpg](/.attachments/SCREEN%2016-d9946fb5-03a5-4bfa-afed-eb78499f4350.jpg)
+![SCREEN 16.jpg](/.attachments/SCREEN%2016-b4344f3c-c817-4d61-adb8-abe736866dc3.jpg)
 
 8. Click right mouse button on Spline 
 9. Choose "Spline Generation Panel" to easily add new spline points. More information about Spline utility:
  https://docs.unrealengine.com/4.26/en-US/BuildingWorlds/BlueprintSplines/HowTo/EditSplineComponentInEditor/
 https://docs.unrealengine.com/4.27/en-US/BuildingWorlds/BlueprintSplines/Reference/SplineEditorTool/
 
-![SCREEN 17.jpg](/.attachments/SCREEN%2017-5b3a319c-a039-46e7-8037-568f609ecc51.jpg)
+![SCREEN 17.jpg](/.attachments/SCREEN%2017-1f7024f0-8d8b-4557-856a-a94d5ad51447.jpg)
 
 10. It is important for visibility issues to set all points to about 100 cm above ground
 
-![SCREEN 18.JPG](/.attachments/SCREEN%2018-2febaba5-da55-4b84-8dbe-5835f1615df9.JPG)
+![SCREEN 18.JPG](/.attachments/SCREEN%2018-75e47d0b-d539-43c8-b09a-c9af2952ddc9.JPG)
 
 11. Choose created XvpSpline (not spline component)
 12. In details window find "Spline Static Mesh" 
@@ -105,26 +105,26 @@ https://docs.unrealengine.com/4.27/en-US/BuildingWorlds/BlueprintSplines/Referen
 14. Open "View Options" list
 15. Toggle on "Show Engine Content"
 
-![SCREEN 19.jpg](/.attachments/SCREEN%2019-63be38ef-2adb-4e7a-b4e1-6a43fb56aff9.jpg)
+![SCREEN 19.jpg](/.attachments/SCREEN%2019-a0b1d9d0-7044-4cf1-8aed-1cca696ff606.jpg)
 
 16. Set "Cylinder" from list next to the "Spline Static Mesh"
 17. Set any desired material from list next to the "Spline Mesh Material"
 18. When you end modyfing Spline on scene, click "Edit Blueprint" button
 19. Then press "Apply Instance Changes to Blueprint"
 
-![SCREEN 20.jpg](/.attachments/SCREEN%2020-4a3c0dd8-d291-4dec-811b-d7550bf4d4cf.jpg)
+![SCREEN 20.jpg](/.attachments/SCREEN%2020-55c447b9-3950-434f-a417-4ccde8d937a6.jpg)
 
 20. Open "View Options"
 21. Make sure that only "Show C++ Classes" and "Show Plugin Content" is toggled on
 
-![SCREEN 21.jpg](/.attachments/SCREEN%2021-a205c564-c002-4955-acbe-4d55c202b814.jpg)
+![SCREEN 21.jpg](/.attachments/SCREEN%2021-53779ebe-1132-4a92-b9fe-584bf3ffb82a.jpg)
 
 # Creating a new vehicle blueprint
 
 1. Drag pawn example from "XVP Content" -> "XVP" -> "Blueprints" to "Content"
 2. Choose "Copy Here" option
 
-![SCREEN 22.jpg](/.attachments/SCREEN%2022-60a087f3-e4db-4a97-adcf-534e63923ded.jpg)
+![SCREEN 22.jpg](/.attachments/SCREEN%2022-82cb3088-6eee-42b8-aa2c-17e4601678a4.jpg)
 
 # Editing a new vehicle blueprint
 
@@ -134,37 +134,37 @@ https://docs.unrealengine.com/4.27/en-US/BuildingWorlds/BlueprintSplines/Referen
 4. Set appriopriate materials
 5. Set location, rotation and scale
 
-![SCREEN 23.JPG](/.attachments/SCREEN%2023-10396a71-138a-4d11-a0b1-16160c290abe.JPG)
+![SCREEN 23.JPG](/.attachments/SCREEN%2023-e1aeca30-c430-4dbe-b697-5bd472eeec62.JPG)
 
 6. Remove placeholder steering wheel meshes and replace them with your own
 7. Set appriopriate static mesh and materials
 8. Set location, rotation and scale
 
-![SCREEN 25.JPG](/.attachments/SCREEN%2025-9bc9544d-ee3b-429f-89fc-de9a47aad6b6.JPG)
+![SCREEN 25.JPG](/.attachments/SCREEN%2025-16ce7de2-6e29-4693-9693-ec73140abc1f.JPG)
 
 9. Remove placeholder body meshes and replace them with your own
 10. Set appriopriate static mesh and materials, set location, rotation and scale
 
-![SCREEN 26.JPG](/.attachments/SCREEN%2026-abcea7ea-2591-48b9-be59-ee68fe6ca40c.JPG)
+![SCREEN 26.JPG](/.attachments/SCREEN%2026-308a175b-483f-469b-ba6d-3c9ab0b26999.JPG)
 
 11. Change collisions
 
-![SCREEN 27.JPG](/.attachments/SCREEN%2027-c03167cc-0b95-4835-ab10-11aeb8cd38b8.JPG)
+![SCREEN 27.JPG](/.attachments/SCREEN%2027-866d3049-d763-466f-be5e-c2cf408991c0.JPG)
 
 12. Change weights
 
-![SCREEN 28.JPG](/.attachments/SCREEN%2028-4922c9b0-daa1-4250-b282-e9f5e6a801f0.JPG)
+![SCREEN 28.JPG](/.attachments/SCREEN%2028-f787252a-3a5a-4dad-8a61-d28b0623aeeb.JPG)
 
 13. Set wheel coliders to appiopriate locations
 
-![SCREEN 29.JPG](/.attachments/SCREEN%2029-104aa34e-88c2-4698-b983-5488a798ccdb.JPG)
+![SCREEN 29.JPG](/.attachments/SCREEN%2029-23a0238a-bc16-40bd-9b30-83de7cacc32d.JPG)
 
 14. Set on all added meshes, "Collsions Presets" to "NoCollision"
 
-![SCREEN 30.JPG](/.attachments/SCREEN%2030-680e597a-6c9d-4fd1-9b9d-62edd9aa6ddf.JPG)
+![SCREEN 30.JPG](/.attachments/SCREEN%2030-d2d5fccc-3ee9-4637-85b1-e3fb08f08101.JPG)
 
 15. To change default vehicle to newly created vehicle, open created GameMode
 16. Change Default Pawn Class to newly created vehicle
 
-![SCREEN 31.JPG](/.attachments/SCREEN%2031-fac7fc03-061a-44b5-8cd7-c8de92d9dd3b.JPG)
+![SCREEN 31.JPG](/.attachments/SCREEN%2031-771fee71-f83b-4b1a-b331-66f7a30010bc.JPG)
 
