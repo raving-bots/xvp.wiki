@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 # Configuring the main blueprint classes
 
 1. Choose "Content" folder in Contetn Browser
