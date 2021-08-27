@@ -2,7 +2,7 @@
 
 # Configuring the main blueprint classes
 
-1. Choose "Content" folder in Content Browser
+1. Choose "Content" folder in the Content Browser
 2. Press right mouse button on an empty area in the Content Browser
 3. Choose "Blueprint Class"
 
