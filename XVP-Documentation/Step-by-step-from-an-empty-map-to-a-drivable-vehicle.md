@@ -47,7 +47,7 @@
 
 ![SCREEN 8.JPG](/.attachments/SCREEN%208-d9c84fc6-9747-4b72-8819-a2bb000666d1.JPG)
 
-4. Go to "Plugins" -> "XVP" -> "Config" folder
+4. Find project folder, then go to "Plugins" -> "XVP" -> "Config" folder
 5. Select "ExampleInput.ini"
 6. Press "Open" button
 
