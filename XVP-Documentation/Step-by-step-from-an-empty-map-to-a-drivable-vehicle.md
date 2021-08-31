@@ -47,6 +47,10 @@
 
 ![SCREEN 7.JPG](/.attachments/SCREEN%207-f4bf3e48-f94c-4e8f-8f15-c58bcfff97bb.JPG)
 
+19. Drag o "BP_XvpWorld_Example" from "XVP Content" -> "XVP" -> "Blueprints" to the level
+
+![SCREEN 34.JPG](/.attachments/SCREEN%2034-957f062a-513a-426e-a2c4-a8ea3138379d.JPG)
+
 # Configuring the default input
 
 1. Open "Settings" -> "Project Settings" again
