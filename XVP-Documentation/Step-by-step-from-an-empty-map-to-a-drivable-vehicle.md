@@ -65,7 +65,7 @@
 
 ![SCREEN 9.JPG](/.attachments/SCREEN%209-7e1ed04e-fe88-4913-adce-55cd3b554d41.JPG)
 
-7. If successful, a list of actions and axes should be filled in. If not successful: copy the contents of Plugins/XVP/Config/ExampleInput.ini to your project's Config/DefaultInput.ini
+7. If successful, a list of actions and axes should be filled in. If not successful: close the editor, then copy the contents of Plugins/XVP/Config/ExampleInput.ini to your project's Config/DefaultInput.ini
 
 ![SCREEN 10.JPG](/.attachments/SCREEN%2010-1cf99529-8c7a-45d9-834f-cde3d627b7a2.JPG)
 
