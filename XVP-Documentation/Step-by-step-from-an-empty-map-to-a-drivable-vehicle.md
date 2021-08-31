@@ -40,8 +40,8 @@
 
 13. Choose "Maps & Modes" tab
 14. Set "Default GameMode" to just created Game Mode
-15. Set "Default Pawn Class" to "BP_XvpPawn_ExampleBlue", it will be default vehicle in game
-16. Set "HUD Class" to "BP_XvpHUD_Example", it will be HUD used in game
+15. Set "Default Pawn Class" to "BP_XvpPawn_ExampleBlue", it will be the default vehicle in the game
+16. Set "HUD Class" to "BP_XvpHUD_Example", it will be HUD used in the game
 17. Set "PlayerController Class" to just created Player Controller
 18. Remember to save every time you modify any file
 
@@ -61,7 +61,7 @@
 
 ![SCREEN 9.JPG](/.attachments/SCREEN%209-7e1ed04e-fe88-4913-adce-55cd3b554d41.JPG)
 
-7. If successful, list of actions and axes should be filled in
+7. If successful, a list of actions and axes should be filled in
 
 ![SCREEN 10.JPG](/.attachments/SCREEN%2010-1cf99529-8c7a-45d9-834f-cde3d627b7a2.JPG)
 
@@ -110,7 +110,7 @@
 ![SCREEN 18.JPG](/.attachments/SCREEN%2018-75e47d0b-d539-43c8-b09a-c9af2952ddc9.JPG)
 
 11. Choose created XvpSpline (not spline component)
-12. In the details window find "Spline Static Mesh"
+12. In the details window, find "Spline Static Mesh"
 13. Open a list next to "Spline Static Mesh"
 14. Open the "View Options" list
 15. Toggle on "Show Engine Content"
@@ -164,7 +164,7 @@ The best thing, in the beginning, is to read [more information about configuring
 
 ![SCREEN 28.JPG](/.attachments/SCREEN%2028-f787252a-3a5a-4dad-8a61-d28b0623aeeb.JPG)
 
-10. Set wheel coliders to appiopriate locations
+10. Set wheel colliders to appropriate locations
 
 ![SCREEN 29.JPG](/.attachments/SCREEN%2029-23a0238a-bc16-40bd-9b30-83de7cacc32d.JPG)
 
