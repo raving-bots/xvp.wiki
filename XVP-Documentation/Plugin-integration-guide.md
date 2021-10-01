@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 # Downloading the plugin
 
 ## Source version
@@ -35,15 +33,15 @@ The correct folder has an `XVP.uplugin` file inside.
 
 To update the plugin you must close the editor and first **remove** the entire `XVP` folder from `Plugins`, and then copy the new one. Otherwise the project might fail to compile or work properly.
 
-![12.jpg](/.attachments/12-f6e3a80e-307f-48ad-948f-738e64360702.jpg)
+[[/.attachments/12-f6e3a80e-307f-48ad-948f-738e64360702.jpg]]
 
 You can enable or disable the plugin through the Plugins window ("Settings" -> "Plugins" -> "Project" -> "Physics"):
 
-![10.JPG](/.attachments/10-0f876a4e-8b50-41f4-80c7-67fe3decd2cc.JPG)
+[[/.attachments/10-0f876a4e-8b50-41f4-80c7-67fe3decd2cc.JPG]]
 
 To make the plugin content visible, press "View Options" in Content Browser, then toggle on "Show Plugin Content":
 
-![1.jpg](/.attachments/1-65536868-ab2b-4d80-9279-176b0e77bace.jpg)
+[[/.attachments/1-65536868-ab2b-4d80-9279-176b0e77bace.jpg]]
 
 To test the plugin with the example content:
 
@@ -53,13 +51,13 @@ To test the plugin with the example content:
 1. Set the pawn class in your GameMode to `BP_XvpPawn_ExampleRed` or `BP_XvpPawn_ExampleBlue`
 1. Start the game
 
-![A.JPG](/.attachments/A-f03b11d6-79f2-4dda-ab0a-793e1aab2be3.JPG)
+[[/.attachments/A-f03b11d6-79f2-4dda-ab0a-793e1aab2be3.JPG]]
 
 Alternatively you can add the the `BP_XvpWorld_Example` blueprint to your own map.
 
 **NOTE**: the plugin includes several example assets that you can use as a base for your own. To do that, always duplicate them into your project Content folder. While the engine might let you edit them inside the plugin, you will risk losing your changes on plugin updates.
 
-![2.JPG](/.attachments/2-1a8c4f4f-83d5-4d33-ab18-f07cbd4e82a8.JPG)
+[[/.attachments/2-1a8c4f4f-83d5-4d33-ab18-f07cbd4e82a8.JPG]]
 
 # Plugin overview
 
@@ -86,15 +84,15 @@ The class constructor already adds necessary components to the actor. In the blu
 
 "Surface Manager" contains informations about surface types (friction, rolling resistance, bump, skid etc.). The example blueprint contains the standard definitions that use the included physics materials.
 
-![4.JPG](/.attachments/4-bae7d889-2b9e-46c6-9870-faa5c4aa8c98.JPG)
+[[/.attachments/4-bae7d889-2b9e-46c6-9870-faa5c4aa8c98.JPG]]
 
 "Vehicle Manager" contains list of vehicle pawns and theirs displayed names. This is used only by the example UI code, and can be safely ignored if you have your own.
 
-![5.JPG](/.attachments/5-dbd8386f-f4f3-4032-b5b9-547abc18f2d6.JPG)
+[[/.attachments/5-dbd8386f-f4f3-4032-b5b9-547abc18f2d6.JPG]]
 
 Additionally on the XvpWorld itself there's a `MaxParallelism` property that determines how many worker threads are used for the ECS simulation. Two special values are 0 (uses the number of cores - 1) and 1 (which runs all jobs on the game thread and doesn't use the Taskflow library at all).
 
-![B.JPG](/.attachments/B-6abe9400-2915-4401-a516-555a7d893f5f.JPG)
+[[/.attachments/B-6abe9400-2915-4401-a516-555a7d893f5f.JPG]]
 
 ## IXvpPawnUI, IXvpPawnIO and XvpPawn
 
@@ -104,7 +102,7 @@ The example UI code also uses the `IXvpPawnUI` interface and the `FXvpPawnUpdate
 
 If you don't have any special requirements for the pawn class, you can simply use the `AXvpPawn` actor as a base, which implements both of the above interfaces for you. The included example pawn blueprints inherit from this class. You can also create a subclass and reparent your blueprints to it, if you wish to override the I/O methods (e.g. to inject your own inputs) but leave the UI code as-is.
 
-See [Configuring a new vehicle model](/XVP-Documentation/Configuring-a-new-vehicle-model) for the blueprint documentation.
+See [[Configuring a new vehicle model]] for the blueprint documentation.
 
 ## XvpInputActionSet
 
@@ -127,7 +125,7 @@ The plugin includes a few classes that implement a simple HUD, a runtime paramet
 
 Using these classes and blueprint is entirely optional. You can safely ignore this if you want to use your own UI. Reading the source should give you an idea on how to extract HUD information from the simulation.
 
-![C.jpg](/.attachments/C-7a997804-2067-4844-9508-66f9e1930257.jpg)
+[[/.attachments/C-7a997804-2067-4844-9508-66f9e1930257.jpg]]
 
 Most of the UI is implemented in native code with UMG blueprints providing layout and bindings:
 
