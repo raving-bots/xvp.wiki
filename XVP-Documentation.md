@@ -17,7 +17,7 @@ The descriptions are supplemented gradually.
 
 # Third party assets
 
-The XVP plugin does not come with 3rd party assets. However, external assets were used for creating the XVPDemo project. You can use all contents of the XVPDemo project if you already purchased the following assets:
+The XVP plugin does not come with 3rd party assets. Below is a list of external assets that you can use to recreate the XVP demo:
 
 1. [Urban City (UE Marketplace)](https://www.unrealengine.com/marketplace/en-US/product/urban-city)
 1. [Meadow - Environment Set (UE Marketplace)](https://www.unrealengine.com/marketplace/en-US/product/meadow-environment-set)
