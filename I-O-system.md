@@ -13,7 +13,7 @@ XVP can use devices with no prior knowledge of them. The devices are discovered 
 
 ## Overview
 
-![XVP_IO](https://user-images.githubusercontent.com/17933/201956009-e18183cd-c881-46bb-b331-22b6256998c6.svg)
+![XVP_IO](https://user-images.githubusercontent.com/17933/201958539-12afb15f-6328-44b9-9ace-75588afe157c.svg)
 
 In the diagram above yellow blocks denote integration points, blue blocks are XVP core classes, and green blocks are possible custom implementations you can inject at that point.
 
