@@ -185,9 +185,11 @@ struct FMyInputProvider final : IXvpWheelDeviceProvider
 * `GetLabel`: should return the internal unambiguous description of the device (this is used for logging)
 * `GetDisplayName`: should return the display name of the device (this is used for UI)
 * `GetKind`: should return the primary kind of the device (currently this should be `EXvpAxisKind::Wheel` most of the time)
-* `GetAxis`: must return the current value of the given axis; the axis enum is based on DirectInput but every API should have a similar concept of axis and button numbers
-* `Update`: should query the current device state (if that's needed) so that `GetAxis` returns up-to-date values
+* `GetAxis`: must return the current value of the given axis -- this should be the same as `GetState()[Axis]`
+* `GetState`: must return the current value of all axes known to this device
+* `Update`: should query the current device state (if that's needed) so that `GetAxis` and `GetState` return up-to-date values
 * `SendForceFeedback`: if the device supports Force Feedback effects (or similar), this should update the effect playback on the device
 
-For a complete example look at `XVP_DirectInput` module.
+Known axis names are in `XVP::IO::Axes` namespace, but the provider is not limited to using these. Axis names should generally follow the convention of `<DeviceType>/<AxisName>` but are entirely freeform and matched with `FName` comparisons.
 
+For a complete example look at `XVP_IO_Windows` module.
