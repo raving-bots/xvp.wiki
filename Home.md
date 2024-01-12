@@ -11,6 +11,7 @@ The descriptions are supplemented gradually.
 1. [[Plugin integration guide]]
 1. [[Step by step from an empty map to a drivable vehicle]]
 1. [[Configuring a new vehicle model]]
+1. [[Configuring a traffic lights system]]
 1. [[Conversion of physical units]]
 
 # Third party assets
