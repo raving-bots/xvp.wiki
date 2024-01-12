@@ -12,7 +12,7 @@ _In this step, we set the light cycle configuration, which determines how long a
 1. For each added Traffic Signal Config, enter the number of phases that will be in the cycle into the "Count" field
 1. Enter the times of individual phases in fields P0, P1, P2, etc. (e.g. if "Count" is equal to 2, then fill in P0, P1)
 
-If all the traffic lights operate in the same cycles (go through the loop at the same time), then one config is enough. Changing the initial phase allows you to shift the state in which a given light will be.
+If all the traffic lights operate in the same cycles (go through the loop at the same time), then one config is enough. Changing the initial phase allows you to shift the state in which a given light will be (usually 0 for vehicles, 1 for pedestrians).
 
 # 2) Set traffic lights in AI space 
 _This step allows AI vehicles to know which road segments are affected by the lights_
@@ -37,4 +37,4 @@ _In order for the traffic light models to be synchronized with the AI system sup
 1. Select XaiTrafficSignalerPresentationConfig  component, open "Details" window
 1. Enter Static Mesh Name - the name of the mesh containing the material that is to change the appearance of the lights, then in the "Dynamic Material Instance Index" enter the index of this material (e.g. 0 if it has only one material)
 1. Enter Light Param Names in Visuals Config tab - These are the material instance parameters that will be modified (as values 0 or 1) depending on the system state
-1. For each blueprint instance on the map (not a general blueprint), enter Traffic Signaler Type (Vehicle or Pedestrian), Traffic Signal Id and start phase (usually 0). Traffic Signaler Id is the Traffic Signal Configs index (see "Prepare Space Data in Space Manager" step).
+1. For each blueprint instance on the map (not a general blueprint), enter Traffic Signaler Type (Vehicle or Pedestrian), Traffic Signal Id and start phase (usually 0 for vehicles, 1 for pedestrians). Traffic Signaler Id is the Traffic Signal Configs index (see "Prepare Space Data in Space Manager" step).
