@@ -10,7 +10,7 @@ _In this step, we set the light cycle configuration, which determines how long a
 1. Choose "Traffic Signal Phase" (Three or four signal phased)
 1. In list "Traffic Signal Configs", add new list items (these will correspond to traffic light cycles)
 1. For each added Traffic Signal Config, enter the number of phases that will be in the cycle into the "Count" field
-1. Enter the times of individual phases in fields P0, P1, P2, etc. (e.g. if "Count" is equal to 2, then fill in P0, P1)
+1. Enter the times of individual phases in fields P0, P1, P2, etc. (e.g. if "Count" is equal to 2, then fill in only P0 and P1)
 
 If all the traffic lights operate in the same cycles (go through the loop at the same time), then one config is enough. Changing the initial phase allows you to shift the state in which a given light will be (usually 0 for vehicles, 1 for pedestrians).
 
